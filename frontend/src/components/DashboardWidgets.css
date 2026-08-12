@@ -1,0 +1,456 @@
+/* Dashboard Widgets - Task Manager Style */
+
+.dashboard-widgets {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 12px;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  border-radius: 8px;
+  overflow-y: auto;
+  max-height: 100%;
+}
+
+.widgets-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 10px;
+  width: 100%;
+}
+
+.widgets-row.wide {
+  grid-template-columns: 1fr;
+}
+
+/* Widget Base Styles */
+.widget {
+  background: white;
+  border-radius: 6px;
+  padding: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  border-left: 4px solid #3b82f6;
+  display: flex;
+  flex-direction: column;
+  min-height: 90px;
+  font-family: 'Segoe UI', 'Helvetica Neue', sans-serif;
+}
+
+.widget:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transform: translateY(-2px);
+}
+
+/* Widget Color Variants */
+.widget-primary {
+  border-left-color: #3b82f6;
+  background: linear-gradient(135deg, #ffffff 0%, #f0f4ff 100%);
+}
+
+.widget-primary .widget-icon {
+  color: #3b82f6;
+}
+
+.widget-info {
+  border-left-color: #06b6d4;
+  background: linear-gradient(135deg, #ffffff 0%, #ecf9ff 100%);
+}
+
+.widget-info .widget-icon {
+  color: #06b6d4;
+}
+
+.widget-success {
+  border-left-color: #22c55e;
+  background: linear-gradient(135deg, #ffffff 0%, #f0fdf4 100%);
+}
+
+.widget-success .widget-icon {
+  color: #22c55e;
+}
+
+.widget-warning {
+  border-left-color: #f59e0b;
+  background: linear-gradient(135deg, #ffffff 0%, #fffbeb 100%);
+}
+
+.widget-warning .widget-icon {
+  color: #f59e0b;
+}
+
+.widget-secondary {
+  border-left-color: #8b5cf6;
+  background: linear-gradient(135deg, #ffffff 0%, #faf5ff 100%);
+}
+
+.widget-secondary .widget-icon {
+  color: #8b5cf6;
+}
+
+.widget-chart {
+  border-left-color: #ec4899;
+  background: linear-gradient(135deg, #ffffff 0%, #fff0f8 100%);
+}
+
+.widget-chart .widget-icon {
+  color: #ec4899;
+}
+
+.widget-detailed {
+  border-left-color: #14b8a6;
+  background: linear-gradient(135deg, #ffffff 0%, #f0fdf4 100%);
+}
+
+.widget-detailed .widget-icon {
+  color: #14b8a6;
+}
+
+/* Widget Header */
+.widget-header {
+  margin-bottom: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.widget-title {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  font-weight: 600;
+  color: #2d3748;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+
+.widget-icon {
+  font-size: 13px;
+  flex-shrink: 0;
+}
+
+.widget-value-large {
+  font-size: 22px;
+  font-weight: 700;
+  color: #1a202c;
+  line-height: 1;
+}
+
+/* Widget Body */
+.widget-body {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 8px 0;
+}
+
+.widget-body.detailed-list {
+  flex-direction: column;
+  align-items: stretch;
+  gap: 12px;
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+.sparkline {
+  filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.1));
+}
+
+/* Mini Chart Styles */
+.mini-chart {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 10px;
+  background: #f8f9fa;
+  border-radius: 4px;
+  border-left: 3px solid #3b82f6;
+}
+
+.chart-label {
+  font-size: 11px;
+  font-weight: 600;
+  color: #4b5563;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+
+.chart-value {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1a202c;
+}
+
+.chart-bar {
+  height: 6px;
+  background: #e2e8f0;
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.bar-fill {
+  height: 100%;
+  border-radius: 3px;
+  transition: width 0.3s ease;
+}
+
+.chart-trend {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.chart-trend.positive {
+  color: #22c55e;
+}
+
+.chart-trend.negative {
+  color: #ef4444;
+}
+
+/* Widget Footer */
+.widget-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: auto;
+  padding-top: 8px;
+  border-top: 1px solid #e2e8f0;
+  font-size: 11px;
+  color: #718096;
+}
+
+.status-indicator {
+  font-size: 12px;
+  display: inline-flex;
+  align-items: center;
+}
+
+.status-indicator.green {
+  color: #22c55e;
+}
+
+.status-indicator.red {
+  color: #ef4444;
+}
+
+.status-indicator.blue {
+  color: #3b82f6;
+}
+
+.status-indicator.orange {
+  color: #f59e0b;
+}
+
+/* No Data State */
+.no-data {
+  text-align: center;
+  color: #a0aec0;
+  font-size: 12px;
+  padding: 20px;
+  font-style: italic;
+}
+
+/* Telecom Provider Section */
+.telecom-row {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 8px 0;
+}
+
+.telecom-section-title {
+  font-size: 12px;
+  font-weight: 700;
+  color: #2d3748;
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+
+.telecom-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 10px;
+  width: 100%;
+}
+
+/* Telecom Card */
+.telecom-card {
+  background: white;
+  border-radius: 6px;
+  padding: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  border-left: 4px solid #3b82f6;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.telecom-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transform: translateY(-2px);
+}
+
+.telecom-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.telecom-icon {
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  background: rgba(255, 255, 255, 0.5);
+  border-radius: 6px;
+}
+
+.telecom-info {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.telecom-name {
+  font-size: 10px;
+  font-weight: 700;
+  color: #2d3748;
+  text-transform: uppercase;
+  letter-spacing: 0.2px;
+}
+
+.telecom-users {
+  font-size: 14px;
+  font-weight: 700;
+  color: #1a202c;
+}
+
+.telecom-bar {
+  height: 5px;
+  background: #e2e8f0;
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.telecom-footer {
+  font-size: 9px;
+  font-weight: 600;
+  color: #718096;
+  text-transform: uppercase;
+  letter-spacing: 0.1px;
+}
+
+/* Compact Mode */
+.dashboard-widgets.compact {
+  background: transparent;
+  padding: 0;
+  gap: 10px;
+  overflow: visible;
+}
+
+.dashboard-widgets.compact .widgets-row {
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 10px;
+}
+
+.dashboard-widgets.compact .widget {
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  padding: 10px;
+  min-height: 80px;
+}
+
+.dashboard-widgets.compact .telecom-grid {
+  gap: 10px;
+}
+
+.dashboard-widgets.compact .telecom-card {
+  padding: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+  .widgets-row {
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  }
+
+  .widget-value-large {
+    font-size: 24px;
+  }
+}
+
+@media (max-width: 768px) {
+  .dashboard-widgets {
+    padding: 12px;
+    gap: 10px;
+  }
+
+  .widgets-row {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .widget {
+    min-height: 100px;
+    padding: 12px;
+  }
+
+  .widget-value-large {
+    font-size: 20px;
+  }
+
+  .widget-title {
+    font-size: 12px;
+  }
+
+  .widget-icon {
+    font-size: 14px;
+  }
+}
+
+/* Scrollbar Styling */
+.dashboard-widgets::-webkit-scrollbar,
+.widget-body.detailed-list::-webkit-scrollbar {
+  width: 8px;
+}
+
+.dashboard-widgets::-webkit-scrollbar-track,
+.widget-body.detailed-list::-webkit-scrollbar-track {
+  background: #f1f5f9;
+  border-radius: 4px;
+}
+
+.dashboard-widgets::-webkit-scrollbar-thumb,
+.widget-body.detailed-list::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+
+.dashboard-widgets::-webkit-scrollbar-thumb:hover,
+.widget-body.detailed-list::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Animation */
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.widget {
+  animation: slideIn 0.4s ease-out;
+}

@@ -1,0 +1,375 @@
+/* Integration Example Styles */
+/* src/SCREEN/9-INTEGRATION/integration.css */
+
+.integration-container {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.integration-header {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  padding: 20px;
+  color: white;
+  text-align: center;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.integration-header h1 {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 600;
+}
+
+.integration-header p {
+  margin: 5px 0 0 0;
+  opacity: 0.9;
+  font-size: 14px;
+}
+
+.integration-content {
+  display: flex;
+  flex: 1;
+  gap: 16px;
+  padding: 16px;
+  overflow: hidden;
+}
+
+/* Left Panel */
+.left-panel {
+  width: 280px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  overflow-y: auto;
+}
+
+.stats-card,
+.alert-card,
+.area-details-card {
+  background: white;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.stats-card h2,
+.alert-card h3,
+.area-details-card h2 {
+  margin-top: 0;
+  margin-bottom: 12px;
+  color: #333;
+}
+
+.stat-item,
+.stat-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px solid #f0f0f0;
+  font-size: 14px;
+}
+
+.stat-item:last-child,
+.stat-row:last-child {
+  border-bottom: none;
+}
+
+.stat-item strong,
+.stat-row strong {
+  color: #667eea;
+  font-weight: 600;
+}
+
+/* Search Box */
+.search-box {
+  padding: 8px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.search-input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+}
+
+.search-input:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+/* Alert Cards */
+.alert-card {
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+.alert-card.critical {
+  border-left: 4px solid #ef4444;
+}
+
+.alert-card.moderate {
+  border-left: 4px solid #f59e0b;
+}
+
+.alert-card h3 {
+  margin: 0 0 12px 0;
+  font-size: 16px;
+  color: #333;
+}
+
+.area-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.area-item {
+  padding: 10px;
+  background: #f9f9f9;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border-left: 3px solid #667eea;
+}
+
+.area-item:hover {
+  background: #f0f0f0;
+  transform: translateX(4px);
+}
+
+.area-item strong {
+  display: block;
+  font-size: 13px;
+  margin-bottom: 4px;
+  color: #333;
+}
+
+.area-item p {
+  margin: 0;
+  font-size: 12px;
+  color: #666;
+}
+
+/* Map Panel */
+.map-panel {
+  flex: 1;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.leaflet-container {
+  height: 100%;
+  width: 100%;
+}
+
+.popup-content {
+  min-width: 200px;
+}
+
+.popup-content strong {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 4px;
+  color: #333;
+}
+
+.popup-content hr {
+  margin: 8px 0;
+  border: none;
+  border-top: 1px solid #e0e0e0;
+}
+
+.popup-content p {
+  margin: 4px 0;
+  font-size: 12px;
+  color: #666;
+}
+
+/* Right Panel */
+.right-panel {
+  width: 300px;
+  overflow-y: auto;
+}
+
+.area-details-card {
+  height: fit-content;
+}
+
+.detail-section {
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.detail-section:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+}
+
+.detail-section h3 {
+  margin: 0 0 8px 0;
+  font-size: 14px;
+  color: #333;
+  font-weight: 600;
+}
+
+.detail-section p {
+  margin: 4px 0;
+  font-size: 13px;
+  color: #666;
+}
+
+.text-small {
+  font-size: 11px;
+  color: #999;
+  font-style: italic;
+}
+
+/* Status Badge */
+.status-badge {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.status-badge.critical {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.status-badge.high {
+  background: #fef3c7;
+  color: #d97706;
+}
+
+.status-badge.normal {
+  background: #dcfce7;
+  color: #16a34a;
+}
+
+/* Empty State */
+.empty-state {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 300px;
+  color: #999;
+  text-align: center;
+}
+
+/* Chatbot Hint */
+.chatbot-hint {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  padding: 12px 20px;
+  text-align: center;
+  color: white;
+  font-size: 14px;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.chatbot-hint p {
+  margin: 0;
+}
+
+/* Loading & Error States */
+.loading,
+.error {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.loading {
+  color: white;
+}
+
+.error {
+  color: #ef4444;
+}
+
+/* Scrollbar Styling */
+.left-panel::-webkit-scrollbar,
+.alert-card::-webkit-scrollbar,
+.right-panel::-webkit-scrollbar {
+  width: 6px;
+}
+
+.left-panel::-webkit-scrollbar-track,
+.alert-card::-webkit-scrollbar-track,
+.right-panel::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.left-panel::-webkit-scrollbar-thumb,
+.alert-card::-webkit-scrollbar-thumb,
+.right-panel::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 3px;
+}
+
+.left-panel::-webkit-scrollbar-thumb:hover,
+.alert-card::-webkit-scrollbar-thumb:hover,
+.right-panel::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.5);
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+  .integration-content {
+    flex-direction: column;
+  }
+
+  .left-panel,
+  .right-panel {
+    width: 100%;
+    max-height: 250px;
+  }
+
+  .map-panel {
+    min-height: 400px;
+  }
+}
+
+@media (max-width: 768px) {
+  .integration-container {
+    height: auto;
+  }
+
+  .integration-content {
+    flex-direction: column;
+    padding: 8px;
+    gap: 8px;
+  }
+
+  .left-panel,
+  .right-panel {
+    width: 100%;
+    max-height: 200px;
+  }
+
+  .map-panel {
+    height: 400px;
+  }
+
+  .integration-header h1 {
+    font-size: 20px;
+  }
+}

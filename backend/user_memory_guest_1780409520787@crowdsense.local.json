@@ -1,0 +1,35 @@
+{
+  "user_info": {
+    "name": null,
+    "preferences": {},
+    "first_seen": "2026-06-02 19:12:16.287754"
+  },
+  "knowledge": {
+    "facts": {},
+    "corrections": [],
+    "user_mistakes": [],
+    "verified_info": {}
+  },
+  "preferences": {
+    "response_style": "balanced",
+    "preferred_length": "balanced",
+    "emoji_preference": 0,
+    "topics": {},
+    "feedback_history": []
+  },
+  "learning": {
+    "conversation_count": 2,
+    "last_learning": "2026-06-02 19:12:16.288860",
+    "adaptation_level": 0.2
+  },
+  "vocabulary": [
+    "user",
+    "telenor",
+    "rawalpindi"
+  ],
+  "patterns": {
+    "question_types": {},
+    "time_patterns": {},
+    "common_phrases": {}
+  }
+}

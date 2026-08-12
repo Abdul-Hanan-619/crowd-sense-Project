@@ -1,0 +1,36 @@
+{
+  "user_info": {
+    "name": null,
+    "preferences": {},
+    "first_seen": "2026-06-02 19:06:23.200251"
+  },
+  "knowledge": {
+    "facts": {},
+    "corrections": [],
+    "user_mistakes": [],
+    "verified_info": {}
+  },
+  "preferences": {
+    "response_style": "balanced",
+    "preferred_length": "balanced",
+    "emoji_preference": 0,
+    "topics": {},
+    "feedback_history": []
+  },
+  "learning": {
+    "conversation_count": 4,
+    "last_learning": "2026-06-02 19:06:23.201559",
+    "adaptation_level": 0.4
+  },
+  "vocabulary": [
+    "user",
+    "telenor",
+    "what",
+    "jazz"
+  ],
+  "patterns": {
+    "question_types": {},
+    "time_patterns": {},
+    "common_phrases": {}
+  }
+}
